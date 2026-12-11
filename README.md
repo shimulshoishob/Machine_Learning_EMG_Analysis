@@ -153,9 +153,10 @@ git clone https://github.com/shimulshoishob/Machine_Learning_EMG_Analysis.git
 | Name | Student ID | Email | Profile |
 |---|---|---|---|
 | **Shimul Kumar** | 2023-3-60-157 | [2023-3-60-157@std.ewubd.edu](mailto:2023-3-60-157@std.ewubd.edu)<br>[shimulkumarshoishob@gmail.com](mailto:shimulkumarshoishob@gmail.com) | [GitHub](https://github.com/shimulshoishob) |
-| **Farzana Yeasmin Keya** | 2023-3-60-245 | [2023-3-60-245@std.ewubd.edu](mailto:2023-3-60-245@std.ewubd.edu) | — |
-| **Shormin Fiza** | 2023-3-60-243 | [2023-3-60-243@std.ewubd.edu](mailto:2023-3-60-243@std.ewubd.edu)<br>[shorminfiza@gmail.com](mailto:shorminfiza@gmail.com) | — |
-| **Anika Nawar** | 2023-3-60-115 | [2023-3-60-115@std.ewubd.edu](mailto:2023-3-60-115@std.ewubd.edu) | — |
+| **Farzana Yeasmin Keya** | 2023-3-60-245 | [2023-3-60-245@std.ewubd.edu](mailto:2023-3-60-245@std.ewubd.edu)<br>
+[farzanayesminkeya@gmail.com](mailto:farzanayesminkeya@gmail.com)| [GitHub](https://github.com/knowsnothingk) |
+| **Shormin Fiza** | 2023-3-60-243 | [2023-3-60-243@std.ewubd.edu](mailto:2023-3-60-243@std.ewubd.edu)<br>[shorminfiza@gmail.com](mailto:shorminfiza@gmail.com) | [GitHub](https://github.com/shorminfiza) |
+| **Anika Nawar** | 2023-3-60-115 | [2023-3-60-115@std.ewubd.edu](mailto:2023-3-60-115@std.ewubd.edu)| [GitHub](https://github.com/AnikaNawar2106) |
 
 ### 🎓 Supervisor
 
